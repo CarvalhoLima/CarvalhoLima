@@ -10,9 +10,9 @@
 
 ## Sobre mim
 
-Sou iniciante em **Pentest** e **Perícia Forense Digital**, estudando os dois lados do palco: o **Red Team** (ataque, a guitarra distorcida) e o **Blue Team** (defesa, a cozinha que segura a banda). Entender como se ataca me faz defender melhor, e entender o que foi deixado para trás me faz investigar melhor. 🎶
+Sou iniciante em **Pentest** e **Perícia Forense Digital**, estudando os dois lados da moeda: o **Red Team** (ataque) e o **Blue Team** (defesa). Entender como se ataca me faz defender melhor, e entender o que foi deixado para trás me faz investigar melhor. 🎶
 
--  Foco atual: **fundamentos de pentest, análise forense e monitoramento defensivo**
+-  Foco atual: **Fundamentos de pentest, análise forense e monitoramento defensivo**
 -  Estudando: **Fundamentos da programação e da cibersegurança**
 -  Objetivo: **Profissional em Red Team, Blue Team e Perícia Forense Digital**
 -  Lema: *Um passo de cada vez.*
