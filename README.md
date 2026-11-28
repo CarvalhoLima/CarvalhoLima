@@ -51,4 +51,4 @@ Sou iniciante em **Pentest** e **Perícia Forense Digital**, estudando os dois l
 
 ##  Ética
 
-Prático apenas em **ambientes autorizados**: laboratórios próprios, CTFs e plataformas de treino. Segurança ofensiva só faz sentido com permissão e responsabilidade. 
+Pratico apenas em **ambientes autorizados**: laboratórios próprios, CTFs e plataformas de treino. Segurança ofensiva só faz sentido com permissão e responsabilidade. 
