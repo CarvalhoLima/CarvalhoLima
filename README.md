@@ -40,7 +40,7 @@ Sou iniciante em **Pentest** e **Perícia Forense Digital**, estudando os dois l
 
 ## Roadmap de estudos
 
-- [x] Fundamentos de Linux e redes
+- [x] Fundamentos da programação e de cibersegurança
 - [ ] Concluir trilha de pentest iniciante (TryHackMe/HTB)
 - [ ] Praticar análise forense de disco e memória
 - [ ] Montar meu laboratório caseiro (VMs, AD, SIEM)
