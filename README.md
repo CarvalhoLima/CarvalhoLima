@@ -1,35 +1,63 @@
-<h1 align="center"> Olá, eu sou Carvalho </h1>
+<h1 align="center">Olá, eu sou Carvalho </h1>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Red%20Team-Aprendendo-red?style=for-the-badge&logo=kalilinux&logoColor=white" />
-  <img src="https://img.shields.io/badge/Blue%20Team-Aprendendo-0A66C2?style=for-the-badge&logo=shield&logoColor=white" />
+  <em>Um passo de cada vez.</em>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Purple%20Team-Aprendendo-purple?style=for-the-badge&logo=kalilinux&logoColor=white" />
   <img src="https://img.shields.io/badge/Per%C3%ADcia%20Forense-Digital-black?style=for-the-badge&logo=linux&logoColor=white" />
 </p>
 
 ---
 
-## Sobre mim
+##  Sobre mim
 
-Sou iniciante em **Pentest** e **Perícia Forense Digital**, estudando os dois lados da moeda: o **Red Team** (ataque) e o **Blue Team** (defesa). Entender como se ataca me faz defender melhor, e entender o que foi deixado para trás me faz investigar melhor. 🎶
+Sou iniciante em **Purple Team** e **Perícia Forense Digital**, estudando como unir ataque e defesa para fortalecer a segurança de forma contínua. Entender como se ataca me faz defender melhor, e entender o que foi deixado para trás me faz investigar melhor. 
 
--  Foco atual: **Fundamentos de pentest, análise forense e monitoramento defensivo**
--  Estudando: **Fundamentos da programação e da cibersegurança**
--  Objetivo: **Profissional em Red Team, Blue Team e Perícia Forense Digital**
--  Lema: *Um passo de cada vez.*
-
----
-
-## Três lados, um alvo
-
-| Red Team (Ataque) | Blue Team (Defesa) |  Forense (Investigação) |
-|---|---|---|
-| Reconhecimento e enumeração | Monitoramento e detecção | Coleta e preservação de evidências |
-| Exploração de vulnerabilidades | Análise de logs e SIEM | Análise de disco e memória |
-| Escalação de privilégios | Hardening e resposta a incidentes | Linha do tempo de incidentes |
+-  **Foco atual:** fundamentos de segurança, análise forense e detecção de ameaças
+-  **Estudando:** fundamentos da programação e da cibersegurança
+-  **Objetivo:** profissional em Purple Team e Perícia Forense Digital
+-  **Lema:** *Um passo de cada vez.*
 
 ---
 
-##  Plataformas de treino
+##  Duas frentes, um alvo
+
+| Purple Team (Integração) | 🔍 Forense (Investigação) |
+|---|---|
+| Emulação de adversário (MITRE ATT&CK) | Coleta e preservação de evidências |
+| Validação e ajuste de regras de detecção | Análise de disco e memória |
+| Monitoramento, análise de logs e SIEM | Linha do tempo de incidentes |
+| Feedback contínuo entre ataque e defesa | Análise de artefatos e resposta a incidentes |
+
+---
+
+##  Por que Purple Team?
+
+O Purple Team é uma **forma de trabalhar**: simular técnicas de ataque, verificar se elas foram detectadas e ajustar as defesas até que a detecção funcione. É o ciclo que transforma conhecimento ofensivo em proteção real.
+
+```text
+   Simular  ──►  Detectar  ──►  Ajustar  ──►  Repetir
+```
+
+No meu laboratório, a ideia é simular uma técnica de ataque, conferir se ela gera alerta no SIEM e, se não gerar, criar ou melhorar a regra de detecção.
+
+---
+
+##  Ferramentas e tecnologias
+
+<p>
+  <img src="https://img.shields.io/badge/Kali%20Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" />
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" />
+  <img src="https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge&logo=nmap&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" />
+</p>
+
+---
+
+## Plataformas de treino
 
 <p>
   <a href="https://tryhackme.com/p/SEU_USUARIO"><img src="https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white" /></a>
@@ -38,12 +66,14 @@ Sou iniciante em **Pentest** e **Perícia Forense Digital**, estudando os dois l
 
 ---
 
-## Roadmap de estudos
+##  Roadmap de estudos
 
 - [x] Fundamentos da programação e de cibersegurança
-- [ ] Concluir trilha de pentest iniciante (TryHackMe/HTB)
+- [ ] Concluir trilhas introdutórias de segurança (TryHackMe/HTB)
 - [ ] Praticar análise forense de disco e memória
 - [ ] Montar meu laboratório caseiro (VMs, AD, SIEM)
+- [ ] Praticar emulação de adversário com **MITRE ATT&CK** e **Atomic Red Team**
+- [ ] Criar e testar regras de detecção (Sigma / SIEM)
 - [ ] Certificação: **[eJPT / Security+ / CySA+ / CHFI]**
 - [ ] Publicar meus primeiros write-ups
 
@@ -51,4 +81,4 @@ Sou iniciante em **Pentest** e **Perícia Forense Digital**, estudando os dois l
 
 ##  Ética
 
-Pratico apenas em **ambientes autorizados**: laboratórios próprios, CTFs e plataformas de treino. Segurança ofensiva só faz sentido com permissão e responsabilidade. 
+Pratico apenas em **ambientes autorizados**: laboratórios próprios, CTFs e plataformas de treino. Segurança só faz sentido com permissão e responsabilidade.
